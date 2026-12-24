@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/capas.svg" alt="Jeremy Sánchez: web con React y TypeScript, agentes de IA con LLM y MCP, y escritorio nativo con Rust y Tauri" width="100%" />
+<img src="./assets/tres-capas.svg" alt="Jeremy Sánchez: web con React y TypeScript, agentes de IA con LLM y MCP, y escritorio nativo con Rust y Tauri" width="100%" />
 
 **Desarrollador Full Stack | Rust · React · TypeScript · Supabase | IA y agentes**
 
@@ -12,7 +12,7 @@ Desarrollo aplicaciones web y de escritorio de extremo a extremo: interfaces, ba
 
 ## N.O.V.I.X, mi proyecto en Rust
 
-<a href="https://jeremysanchezdev.github.io/novix-web/"><img src="./assets/novix-orbe.svg" alt="El orbe de N.O.V.I.X escucha «Novix, pon música», lo transcribe con Whisper, decide con un LLM y MCP, y responde poniendo la música" width="100%" /></a>
+<a href="https://jeremysanchezdev.github.io/novix-web/"><img src="./assets/orbe-novix.svg" alt="El orbe de N.O.V.I.X escucha «Novix, pon música», lo transcribe con Whisper, decide con un LLM y MCP, y responde poniendo la música" width="100%" /></a>
 
 Asistente de voz con IA para Windows. Lo creé y lo desarrollo yo.
 
