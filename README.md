@@ -1,4 +1,6 @@
-<img src="./assets/portada.svg" alt="Jeremy Sánchez: web con React y TypeScript, agentes de IA y escritorio nativo con Rust" width="100%" />
+<div align="center">
+
+<img src="./assets/capas.svg" alt="Jeremy Sánchez: web con React y TypeScript, agentes de IA con LLM y MCP, y escritorio nativo con Rust y Tauri" width="100%" />
 
 **Desarrollador Full Stack | Rust · React · TypeScript · Supabase | IA y agentes**
 
@@ -10,15 +12,19 @@ Desarrollo aplicaciones web y de escritorio de extremo a extremo: interfaces, ba
 
 ## N.O.V.I.X, mi proyecto en Rust
 
-<img src="./assets/novix.svg" alt="N.O.V.I.X escucha «Novix, pon música», lo transcribe con Whisper, decide con un LLM y MCP, y responde con voz neuronal" width="100%" />
+<a href="https://jeremysanchezdev.github.io/novix-web/"><img src="./assets/novix-orbe.svg" alt="El orbe de N.O.V.I.X escucha «Novix, pon música», lo transcribe con Whisper, decide con un LLM y MCP, y responde poniendo la música" width="100%" /></a>
 
 Asistente de voz con IA para Windows. Lo creé y lo desarrollo yo.
 
-- **App de escritorio** con Rust, Tauri 2 y TypeScript: 39 000 líneas de Rust y más de 400 pruebas.
-- **Voz local sin conexión:** transcripción con Whisper, detección con ONNX Runtime y síntesis neuronal.
-- **Agente de IA** con tool calling, MCP, permisos por riesgo y LLM de OpenAI, Anthropic y Gemini.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="33%"><b>App de escritorio</b><br>Rust, Tauri 2 y TypeScript: 39 000 líneas de Rust y más de 400 pruebas.</td>
+<td align="center" valign="top" width="33%"><b>Voz local sin conexión</b><br>Transcripción con Whisper, detección con ONNX Runtime y síntesis neuronal.</td>
+<td align="center" valign="top" width="33%"><b>Agente de IA</b><br>Tool calling, MCP, permisos por riesgo y LLM de OpenAI, Anthropic y Gemini.</td>
+</tr>
+</table>
 
-[Ver la web](https://jeremysanchezdev.github.io/novix-web/) | [Descargar para Windows](https://github.com/JeremySanchezDev/novix-web/releases/latest) | El código fuente es privado.
+[Ver la web](https://jeremysanchezdev.github.io/novix-web/) | [Descargar para Windows](https://github.com/JeremySanchezDev/novix-web/releases/latest) | El código fuente es privado
 
 <details>
 <summary>Ver una captura de la app</summary>
@@ -32,29 +38,41 @@ Asistente de voz con IA para Windows. Lo creé y lo desarrollo yo.
 
 Julio 2026 – Diciembre 2026, presencial
 
-- Desarrollé y mantuve la intranet corporativa con React 19, TypeScript, Vite y Supabase: más de 25 módulos y 138 000 líneas de código, con más de 1 500 commits propios (95 % del repositorio).
-- Diseñé la base de datos PostgreSQL (150 tablas, más de 400 funciones, más de 320 políticas RLS y 436 migraciones), con permisos por módulo y rol aplicados en el servidor.
-- Reduje una consulta crítica del módulo de flota de 16.7 s a 27 ms al corregir las funciones usadas en las políticas RLS y crear los índices faltantes.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%"><b>Intranet corporativa</b><br>React 19, TypeScript, Vite y Supabase: más de 25 módulos y 138 000 líneas, con más de 1 500 commits propios (95 % del repositorio).</td>
+<td align="center" valign="top" width="50%"><b>Base de datos</b><br>PostgreSQL con 150 tablas, más de 400 funciones, más de 320 políticas RLS y 436 migraciones. Permisos por módulo y rol en el servidor.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><b>Asistencia facial</b><br>Control de asistencia con prueba de vida (MediaPipe) y verificación en servidor.</td>
+<td align="center" valign="top" width="50%"><b>Validación de clientes</b><br>API externa de consulta de DNI y RUC durante el registro de ventas.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><b>Almacén y liquidación</b><br>Trazabilidad por serie e IMEI, escaneo de códigos, auditorías, actas con firma digital y reportes en PDF y Excel.</td>
+<td align="center" valign="top" width="50%"><b>Trabajo con las áreas</b><br>Requerimientos nuevos cada semana, soporte a casi todas las áreas y participación en la creación del área de sistemas.</td>
+</tr>
+</table>
 
-<img src="./assets/consulta.svg" alt="La misma consulta en tiempo real: antes 16.7 segundos, después 27 milisegundos" width="100%" />
+**Rendimiento:** reduje una consulta crítica del módulo de flota de 16.7 s a 27 ms al corregir las funciones de las políticas RLS y crear los índices faltantes.
 
-- Implementé el control de asistencia con prueba de vida facial (MediaPipe) y verificación en servidor.
-- Automaticé almacén y liquidación: trazabilidad por serie e IMEI, escaneo de códigos, auditorías de inventario, actas con firma digital y reportes en PDF y Excel.
-- Integré una API externa de consulta de DNI y RUC para validar los datos de clientes durante el registro de ventas.
-- Entregué nuevos requerimientos cada semana y brindé soporte a casi todas las áreas, participando en la creación del área de sistemas.
+<img src="./assets/consulta-tiempo-real.svg" alt="La misma consulta en tiempo real: antes 16.7 segundos, después 27 milisegundos" width="100%" />
 
 ### Data Engineer Jr. en Lexia, asistente legal con IA
 
 Diciembre 2024 – Abril 2025, remoto
 
-- Diseñé el esquema relacional en PostgreSQL y pipelines de web scraping con Python y Node.js.
-- Desarrollé dashboards con D3.js y Looker Studio para el equipo de producto, en sprints de Scrum.
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%"><b>Datos</b><br>Esquema relacional en PostgreSQL y pipelines de web scraping con Python y Node.js.</td>
+<td align="center" valign="top" width="50%"><b>Dashboards</b><br>D3.js y Looker Studio para el equipo de producto, en sprints de Scrum.</td>
+</tr>
+</table>
 
 ### CTO de MyPersonnel en Hult Prize 2025
 
 Enero 2025 – Abril 2025
 
-- Lideré la visión tecnológica, el prototipo en Figma y la documentación del equipo en una competencia global.
+Lideré la visión tecnológica, el prototipo en Figma y la documentación del equipo en una competencia global.
 
 ## Stack
 
@@ -81,7 +99,7 @@ Enero 2025 – Abril 2025
 ## Otros proyectos
 
 | Proyecto | Qué es | Tecnologías |
-|---|---|---|
+|:---:|:---:|:---:|
 | [J.A.R.V.I.S.](https://github.com/JeremySanchezDev/JARVIS) | Asistente de voz para Windows con memoria local | Python, Groq, SQLite |
 | [XR Inmersión](https://github.com/JeremySanchezDev/Practica05_XR_Inmersion) | Escena de realidad virtual con audio espacial | Unity 6, C#, OpenXR |
 
@@ -90,7 +108,7 @@ Enero 2025 – Abril 2025
 **Ingeniería de Software**, Universidad Autónoma del Perú (marzo 2023 – en curso)
 
 | Certificación | Emisor | Fecha |
-|---|---|---|
+|:---:|:---:|:---:|
 | Analista Programador | Universidad Autónoma del Perú | Nov. 2025 |
 | Análisis de Datos con Power BI | UPC / Becas Grupo Romero | Ene. 2025 |
 | Transformative Data Analytics | UNICOC | Oct. – dic. 2024 |
@@ -99,3 +117,5 @@ Enero 2025 – Abril 2025
 | Programación en Python Intermedio | Universidad Nacional de Ingeniería (UNI) | Ago. 2024 |
 
 **Idiomas:** español (nativo) e inglés (básico)
+
+</div>
