@@ -68,9 +68,11 @@ Diciembre 2024 – Abril 2025, remoto
 </tr>
 </table>
 
-### CTO de MyPersonnel en Hult Prize 2025
+## Evento
 
-Enero 2025 – Abril 2025
+### Hult Prize 2025, proyecto MyPersonnel
+
+Chief Technology Officer (CTO), enero 2025 – abril 2025
 
 Lideré la visión tecnológica, el prototipo en Figma y la documentación del equipo en una competencia global.
 
