@@ -118,6 +118,6 @@ Lideré la visión tecnológica, el prototipo en Figma y la documentación del e
 | Scrum Foundation (SFPC) | CertiProf | Oct. 2024 |
 | Programación en Python Intermedio | Universidad Nacional de Ingeniería (UNI) | Ago. 2024 |
 
-**Idiomas:** español (nativo) e inglés (básico)
+**Idiomas:** español (nativo) e inglés (intermedio)
 
 </div>
