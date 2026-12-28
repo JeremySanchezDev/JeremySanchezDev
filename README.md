@@ -10,6 +10,19 @@ Desarrollo aplicaciones web y de escritorio de extremo a extremo: interfaces, ba
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jeremydevsoft/) [![Correo](https://img.shields.io/badge/Correo-0E2140?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeremy16312928@gmail.com) [![Web de N.O.V.I.X](https://img.shields.io/badge/Web%20de%20N.O.V.I.X-A21C6B?style=for-the-badge)](https://jeremysanchezdev.github.io/novix-web/)
 
+## Entra a mis dos tiendas en 3D
+
+Se recorren caminando, en computadora o celular, y se abren en el navegador sin instalar nada.
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://jeremysanchezdev.github.io/tiendas-3d/tierra-suelta/"><img src="https://raw.githubusercontent.com/JeremySanchezDev/tiendas-3d/main/portada/tierra-suelta.webp" alt="Tierra Suelta: una viverista recibe entre mesas llenas de plantas" width="100%" /></a><br><b><a href="https://jeremysanchezdev.github.io/tiendas-3d/tierra-suelta/">Entrar a Tierra Suelta</a></b><br>Vivero para aprender a cuidar plantas.</td>
+<td align="center" valign="top" width="50%"><a href="https://jeremysanchezdev.github.io/tiendas-3d/tornillo-suelto/"><img src="https://raw.githubusercontent.com/JeremySanchezDev/tiendas-3d/main/portada/tornillo-suelto.webp" alt="Tornillo Suelto: una asesora recibe en una tienda de computadoras" width="100%" /></a><br><b><a href="https://jeremysanchezdev.github.io/tiendas-3d/tornillo-suelto/">Entrar a Tornillo Suelto</a></b><br>Tienda para aprender a armar una computadora.</td>
+</tr>
+</table>
+
+[Ver las dos](https://jeremysanchezdev.github.io/tiendas-3d/) | [Código fuente](https://github.com/JeremySanchezDev/tiendas-3d)
+
 ## N.O.V.I.X, mi proyecto en Rust
 
 <a href="https://jeremysanchezdev.github.io/novix-web/"><img src="./assets/orbe-novix.svg" alt="El orbe de N.O.V.I.X escucha «Novix, pon música», lo transcribe con Whisper, decide con un LLM y MCP, y responde poniendo la música" width="100%" /></a>
