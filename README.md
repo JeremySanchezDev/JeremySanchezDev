@@ -12,12 +12,12 @@ Desarrollo aplicaciones web y de escritorio de extremo a extremo: interfaces, ba
 
 ## Entra a mis dos tiendas en 3D
 
-Se recorren caminando, en computadora o celular, y se abren en el navegador sin instalar nada.
+Se recorren caminando, en computadora o celular, y se abren en el navegador sin instalar nada. Puedes comprar o ponerte detrás de la caja, con un sistema de ventas y códigos QR en cada producto.
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="50%"><a href="https://jeremysanchezdev.github.io/tiendas-3d/tierra-suelta/"><img src="https://raw.githubusercontent.com/JeremySanchezDev/tiendas-3d/main/portada/tierra-suelta.webp" alt="Tierra Suelta: una viverista recibe entre mesas llenas de plantas" width="100%" /></a><br><b><a href="https://jeremysanchezdev.github.io/tiendas-3d/tierra-suelta/">Entrar a Tierra Suelta</a></b><br>Vivero para aprender a cuidar plantas.</td>
-<td align="center" valign="top" width="50%"><a href="https://jeremysanchezdev.github.io/tiendas-3d/tornillo-suelto/"><img src="https://raw.githubusercontent.com/JeremySanchezDev/tiendas-3d/main/portada/tornillo-suelto.webp" alt="Tornillo Suelto: una asesora recibe en una tienda de computadoras" width="100%" /></a><br><b><a href="https://jeremysanchezdev.github.io/tiendas-3d/tornillo-suelto/">Entrar a Tornillo Suelto</a></b><br>Tienda para aprender a armar una computadora.</td>
+<td align="center" valign="top" width="50%"><a href="https://jeremysanchezdev.github.io/tiendas-3d/raiz-cuadrada/"><img src="https://raw.githubusercontent.com/JeremySanchezDev/tiendas-3d/main/portada/raiz-cuadrada.webp" alt="Raíz Cuadrada: una viverista recibe entre mesas llenas de plantas" width="100%" /></a><br><b><a href="https://jeremysanchezdev.github.io/tiendas-3d/raiz-cuadrada/">Entrar a Raíz Cuadrada</a></b><br>Vivero para aprender a cuidar plantas.</td>
+<td align="center" valign="top" width="50%"><a href="https://jeremysanchezdev.github.io/tiendas-3d/al-cubo/"><img src="https://raw.githubusercontent.com/JeremySanchezDev/tiendas-3d/main/portada/al-cubo.webp" alt="Al Cubo: una asesora recibe en una tienda de computadoras" width="100%" /></a><br><b><a href="https://jeremysanchezdev.github.io/tiendas-3d/al-cubo/">Entrar a Al Cubo</a></b><br>Tienda para aprender a armar una computadora.</td>
 </tr>
 </table>
 
